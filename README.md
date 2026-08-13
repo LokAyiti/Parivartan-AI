@@ -2,6 +2,22 @@
 
 AI-powered resume tailoring: upload your resume + one target job description + a city, get back a fully rewritten, ATS-scored (≥90%) resume with every change flagged and traceable to a real fact in your original resume.
 
+## Repo structure
+
+```
+/parivartan     core Python pipeline (parser, scraper, aggregator, rewrite,
+                ats scoring loop, intake interview, export, CLI)
+/backend        FastAPI service wrapping the pipeline (Dockerfile for
+                Railway/Render/Fly.io — long-running, not serverless)
+/frontend       Next.js dark-themed web app (deploys to Vercel)
+/examples       sample resume/JDs, calibration worked examples, audit script
+/docs           ARCHITECTURE.md
+DEPLOYMENT.md   how to deploy backend + frontend and wire them together
+```
+
+**Deploying the web app? See `DEPLOYMENT.md`.** Backend → Railway/Render/Fly.io
+container, frontend → Vercel, connected via `NEXT_PUBLIC_API_URL`.
+
 ## Quick start (offline demo — no credentials needed)
 
 ```bash

@@ -107,14 +107,22 @@ def fetch_posting_stealthy(url: str) -> JobPosting | None:
 
 def scrape_similar_jds(seed_title: str, city: str,
                        posting_urls: list[str] | None = None,
-                       max_postings: int = MAX_POSTINGS) -> list[JobPosting]:
+                       max_postings: int = MAX_POSTINGS,
+                       progress_cb=None) -> list[JobPosting]:
     """Scrape up to `max_postings` postings for the same/similar title in `city`.
 
     Direct posting URLs go through StealthyFetcher when the host is JS-heavy,
     plain Fetcher otherwise; search pages go through the concurrent Spider.
+    `progress_cb(found_count)` is called after each posting is collected.
     """
     postings: list[JobPosting] = []
     seen: set[tuple[str, str]] = set()
+
+    def _add(p: JobPosting) -> None:
+        seen.add(p.dedupe_key)
+        postings.append(p)
+        if progress_cb:
+            progress_cb(len(postings))
 
     for url in posting_urls or []:
         if len(postings) >= max_postings:
@@ -123,8 +131,7 @@ def scrape_similar_jds(seed_title: str, city: str,
             p = (fetch_posting_stealthy(url) if _needs_stealth(url)
                  else _fetch_plain(url))
             if p and p.dedupe_key not in seen:
-                seen.add(p.dedupe_key)
-                postings.append(p)
+                _add(p)
         except Exception as exc:  # anti-bot, timeout, markup change
             log.warning("failed to fetch %s: %s", url, exc)
 
@@ -133,8 +140,7 @@ def scrape_similar_jds(seed_title: str, city: str,
                                 max_postings=max_postings - len(postings))
         for p in spider.run():
             if p.dedupe_key not in seen:
-                seen.add(p.dedupe_key)
-                postings.append(p)
+                _add(p)
 
     return postings[:max_postings]
 

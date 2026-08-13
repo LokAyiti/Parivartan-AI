@@ -1,0 +1,10 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+pypdf>=4.0
+python-docx>=1.1
+openai>=1.40
+anthropic>=0.39
+# Live JD scraping with headless browsers (optional but recommended):
+# scrapling[fetchers]>=2.0  — requires `scrapling install` at build time;
+# see Dockerfile INSTALL_SCRAPLING build arg.
