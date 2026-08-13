@@ -1,0 +1,32 @@
+[
+  {
+    "id": "q1",
+    "gap_skill": "spark",
+    "question": "You mention ETL/data processing work \u2014 did any of it use spark or another distributed compute framework? What was the data size and what did the job produce?"
+  },
+  {
+    "id": "q2",
+    "gap_skill": "pyspark",
+    "question": "Have you built any personal projects, notebooks, dashboards, or side scripts involving pyspark? What was the scale and stack?"
+  },
+  {
+    "id": "q3",
+    "gap_skill": "databricks",
+    "question": "Have you used databricks (or a similar notebook/Spark platform) in any real project, coursework, or job? What did you build and on what data?"
+  },
+  {
+    "id": "q4",
+    "gap_skill": "airflow",
+    "question": "At Fluence Energy you mention CI pipelines/automation \u2014 was any workflow scheduled or orchestrated (cron, Jenkins, airflow, similar)? What did it run, how often, and what triggered it?"
+  },
+  {
+    "id": "q5",
+    "gap_skill": "kafka",
+    "question": "Your work at NanoGraf Corporation involves streaming/telemetry data \u2014 how did that data actually move (message queue, kafka, serial feed, files)? What volume per day, and who consumed it?"
+  },
+  {
+    "id": "q6",
+    "gap_skill": "azure / aws",
+    "question": "Your education lists 'Security, Cloud Computing' \u2014 did you complete any hands-on project, lab, or assignment using azure (or another cloud)? What did you build, and with which services?"
+  }
+]

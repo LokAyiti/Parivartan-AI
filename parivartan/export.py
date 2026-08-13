@@ -51,11 +51,26 @@ def export_change_report(report: ChangeReport, path: str | Path) -> Path:
         "",
         f"- Final ATS score: **{report.ats_score}%** (iterations: {report.iterations})",
         f"- Mode: **{report.mode}**",
+    ]
+    if report.initial_ats_score is not None:
+        lines.append(f"- Initial ATS score (pre-intake): **{report.initial_ats_score}%**")
+    lines += [
         "",
         "## Job descriptions used",
     ]
     for jd in report.jds_used:
         lines.append(f"- {jd.title} @ {jd.company} ({jd.location or 'n/a'}) — {jd.url}")
+    if report.intake_records:
+        lines += ["", "## Intake interview"]
+        for rec in report.intake_records:
+            lines += [
+                f"### Gap: {rec['gap_skill']} — {rec['status']} (confidence: {rec['confidence']})",
+                f"- Q ({rec['id']}): {rec['question_asked']}",
+                f"- A: {rec['user_answer']}",
+            ]
+            if rec["new_bullet_draft"]:
+                lines.append(f"- Draft bullet: {rec['new_bullet_draft']}")
+            lines.append("")
     lines += [
         "",
         "## Score breakdown",

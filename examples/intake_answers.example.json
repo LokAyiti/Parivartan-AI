@@ -1,0 +1,9 @@
+{
+  "_comment": "DEMO answers to show the intake flow end-to-end. Replace with YOUR real answers — the module only adds bullets from what you explicitly confirm.",
+  "q1": "No, I never used Spark or any distributed compute framework in my job.",
+  "q2": "Yes — I wrote a personal PySpark script to clean and aggregate about 1M rows of public IoT telemetry data as a learning project, using PySpark DataFrames on my local machine over a few weekends.",
+  "q3": "I only read about Databricks, never used it hands-on.",
+  "q4": "At Fluence I automated regression test suites in Python integrated into Jenkins and GitLab CI pipelines — the suites ran on every commit, about 250 automated tests per run, accelerating release validation by 25%.",
+  "q5": "At NanoGraf the telemetry moved over CAN/CAN-FD serial feeds into log files, not Kafka — I parsed about 2 GB of logs per day with Python tooling into structured CSV datasets for the analytics team.",
+  "q6": "For my MS Cloud Computing course I built a small AWS project: a Python script that uploaded processed data files to S3 and triggered a Lambda function to validate them, done over one semester as a graded assignment."
+}

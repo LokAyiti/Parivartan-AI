@@ -148,7 +148,24 @@ The variants also use different employers for identical date ranges (PepsiCo/Sou
 - location reframed to the target market (flagged, `needs_review`)
 - bullet-level emphasis/terminology shifts with every number and entity preserved (`examples/worked_examples.json` multi-family few-shot set: `data/ai`, `backend/api`, `generic`)
 
-Running the pipeline on the real base resume (target: Data Engineer, Chicago) converges at ~55% ATS with 100% fact traceability — the honest ceiling. The ~35-point remainder is exactly the vocabulary the variants gained by adding new facts.
+Running the pipeline on the real base resume (target: Data Engineer, Chicago) converges at ~55% ATS with 100% fact traceability — the honest ceiling *from the document alone*. The intake module exists to raise that ceiling truthfully.
+
+## Intake interview module (`intake.py`)
+
+Runs after the first score loop when the score is below 90% and the gap is missing skills/tools rather than wording:
+
+1. **Gap detection** — `detect_gaps()` diffs the target profile against the scored resume (missing tools first by score weight, then skills), capped at 7 gaps/session.
+2. **Hint anchoring** — each gap skill has hint patterns (`_GAP_MAP`): e.g. `airflow` → CI/Jenkins bullets, `aws/azure/gcp` → the "Cloud Computing" coursework line, `kafka` → streaming/telemetry bullets. Questions name the specific role/company/coursework line they spring from. Gaps rendering to the same question body (e.g. aws/azure/gcp on one coursework line) are merged into one question.
+3. **One-at-a-time flow** — questions are dumped to `output/intake_questions.json`; answers come back via `--intake-answers file.json` (chat agent or CLI asks them one at a time).
+4. **Fact validation** — `evaluate_answer()` classifies each answer:
+   - negative/uncertain ("only read about it") → `not_applicable`, no bullet, gap logged as unaddressed
+   - vague/thin → `needs_more_detail` with a follow-up prompt ("roughly how many records / how often?")
+   - detailed with numbers/tools → `added` (confidence high/medium), draft bullet cites the question/answer it came from
+5. **Merge-back** — `merge_bullet()` attaches drafts to the hinted experience entry (or projects), skipping near-duplicates (>0.8 Jaccard token overlap — restating an existing fact adds nothing). User answers join the fact base, the rewrite loop and ethics gate re-run, and the change report shows initial vs recalculated score plus every Q/A and its status.
+
+Every intake change is `needs_review=True`: the user approves/edits each surfaced bullet before export.
+
+Demo: `python -m parivartan.cli ... --intake-answers examples/intake_answers.demo.json` — on the real base resume this lifted the score from 55.3% → 62.8%, with the two negative answers ("never used Spark/Databricks") correctly producing **no** bullets.
 
 ## Known limitations
 

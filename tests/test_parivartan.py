@@ -158,6 +158,60 @@ class TestIterationLoop(unittest.TestCase):
         self.assertLessEqual(iters, ats.MAX_ITERS)
 
 
+class TestIntake(unittest.TestCase):
+    def _gaps_and_questions(self):
+        from parivartan.intake import detect_gaps, generate_questions
+        r = parse_resume(EXAMPLES / "sample_resume.txt")
+        p = _profile()
+        _, bd = ats.score(r, p)
+        gaps = detect_gaps(r, p, bd)
+        return r, gaps, generate_questions(gaps, r)
+
+    def test_gap_detection_targets_missing_terms(self):
+        from parivartan.intake import detect_gaps
+        _, gaps, _ = self._gaps_and_questions()
+        terms = {g.term for g in gaps}
+        self.assertIn("databricks", terms)
+        self.assertIn("airflow", terms)
+        self.assertLessEqual(len(gaps), 7)
+
+    def test_questions_are_specific_and_deduped(self):
+        _, _, questions = self._gaps_and_questions()
+        self.assertLessEqual(len(questions), 7)
+        bodies = [q.text.replace(q.gap_skill, "") for q in questions]
+        self.assertEqual(len(bodies), len(set(bodies)), "duplicate question bodies")
+
+    def test_negative_answer_never_creates_bullet(self):
+        from parivartan.intake import evaluate_answer
+        _, _, questions = self._gaps_and_questions()
+        rec = evaluate_answer(questions[0], "I only read about it, never used it.")
+        self.assertEqual(rec["status"], "not_applicable")
+        self.assertEqual(rec["new_bullet_draft"], "")
+
+    def test_detailed_answer_adds_bullet_and_raises_score(self):
+        from parivartan.intake import evaluate_answer, merge_bullet
+        r, _, questions = self._gaps_and_questions()
+        p = _profile()
+        q = next(q for q in questions if "databricks" in q.gap_skill)
+        answer = ("Yes — for a university project I built a Databricks notebook "
+                  "pipeline with PySpark that cleaned and aggregated about 500,000 "
+                  "rows of IoT telemetry into Delta tables, run weekly for 8 weeks.")
+        rec = evaluate_answer(q, answer)
+        self.assertEqual(rec["status"], "added")
+        self.assertIn(rec["confidence"], ("high", "medium"))
+        before, _ = ats.score(r, p)
+        self.assertTrue(merge_bullet(r, rec))
+        after, _ = ats.score(r, p)
+        self.assertGreater(after, before)
+
+    def test_vague_answer_asks_followup(self):
+        from parivartan.intake import evaluate_answer
+        _, _, questions = self._gaps_and_questions()
+        rec = evaluate_answer(questions[0], "Yes, I used it for a project once.")
+        self.assertEqual(rec["status"], "needs_more_detail")
+        self.assertIn("FOLLOW-UP", rec["new_bullet_draft"])
+
+
 class TestPipeline(unittest.TestCase):
     def test_end_to_end_offline(self):
         from parivartan.pipeline import run
@@ -172,8 +226,35 @@ class TestPipeline(unittest.TestCase):
                 out_dir=tmp)
             self.assertTrue((Path(tmp) / "tailored_resume.docx").exists())
             self.assertTrue((Path(tmp) / "change_report.md").exists())
+            self.assertTrue((Path(tmp) / "intake_questions.json").exists())
             self.assertEqual(len(report.jds_used), 11)
             self.assertTrue(all(c.kind != "title" or c.needs_review
+                                for c in report.changes))
+
+    def test_pipeline_with_intake_answers(self):
+        from parivartan.pipeline import run
+        import json
+        with tempfile.TemporaryDirectory() as tmp:
+            # First pass: dump questions.
+            run(resume_path=EXAMPLES / "sample_resume.txt",
+                seed_jd_path=EXAMPLES / "seed_jd.txt", city="Austin, TX",
+                worked_example_path=EXAMPLES / "worked_example.json",
+                mode="strict", offline_jds_dir=EXAMPLES / "jds", out_dir=tmp)
+            questions = json.loads(
+                (Path(tmp) / "intake_questions.json").read_text())
+            q = next(q for q in questions if "databricks" in q["gap_skill"])
+            answers = {q["id"]: "Built a Databricks notebook pipeline with "
+                                "PySpark over 500,000 telemetry rows into Delta "
+                                "tables for a university project, run weekly."}
+            report = run(resume_path=EXAMPLES / "sample_resume.txt",
+                         seed_jd_path=EXAMPLES / "seed_jd.txt", city="Austin, TX",
+                         worked_example_path=EXAMPLES / "worked_example.json",
+                         mode="strict", offline_jds_dir=EXAMPLES / "jds",
+                         intake_answers=answers, out_dir=tmp)
+            self.assertIsNotNone(report.initial_ats_score)
+            self.assertGreater(report.ats_score, report.initial_ats_score)
+            self.assertEqual(len(report.intake_records), 1)
+            self.assertTrue(any(c.kind == "intake" and c.needs_review
                                 for c in report.changes))
 
 

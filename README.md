@@ -37,11 +37,14 @@ Then run without `--offline-jds` (optionally passing `--posting-url <url>` for k
 
 1. **Scrape** ~10–12 same-title postings in your target city via [Scrapling](https://github.com/D4Vinci/Scrapling) — `StealthyFetcher` for JS-heavy boards, concurrent `Spider` with robots.txt compliance, dedupe by title+company.
 2. **Aggregate** all JDs into one target profile: role title, seniority, ranked skills/tools, responsibilities.
-3. **Realign** the headline (strict vs aggressive mode — historical job titles are never fabricated, all changes flagged).
-4. **Rewrite** the entire resume — summary, skills, all bullets — calibrated against your worked example, structured as Action + Tool/Method + Quantifiable Impact.
+3. **Realign** the headline (strict vs aggressive mode) and location — historical job titles are never fabricated, all changes flagged.
+4. **Rewrite** the entire resume — summary, skills, all bullets — calibrated against your worked examples, structured as Action + Tool/Method + Quantifiable Impact.
 5. **Score** against the target profile and loop until ≥90%.
+6. **Intake interview** (when below 90%): targeted one-at-a-time questions about your REAL undocumented experience — cloud coursework projects, under-described ETL work, automation in non-data language. Confirmed facts are merged as reviewable bullets and the score is recalculated. Negative answers ("never used it") are logged as unaddressed gaps, never forced.
 
-Ethics gate: any rewrite containing a number or named entity not present in your original resume is rejected automatically.
+Ethics gate: any rewrite containing a number or named entity not present in your original resume (or in facts you confirmed during intake) is rejected automatically.
+
+When a run lands below 90%, `output/intake_questions.json` contains your personalized questions — answer them in a JSON file and re-run with `--intake-answers answers.json` (see `examples/intake_answers.example.json` for the format).
 
 See `docs/ARCHITECTURE.md` for the full design, scoring formula, and limitations.
 

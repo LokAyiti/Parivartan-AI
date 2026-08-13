@@ -91,3 +91,5 @@ class ChangeReport:
     keywords_missing: list[str] = field(default_factory=list)
     jds_used: list[JobPosting] = field(default_factory=list)
     score_breakdown: dict[str, float] = field(default_factory=dict)
+    initial_ats_score: float | None = None   # set when intake changed the score
+    intake_records: list[dict] = field(default_factory=list)
