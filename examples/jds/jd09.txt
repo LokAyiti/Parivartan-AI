@@ -1,0 +1,3 @@
+Analytics Engineer | Travis Ventures | Austin, TX
+
+Bridge data engineering and analytics: build transformation layers with dbt and SQL on a Databricks/Delta Lake warehouse, orchestrate with Airflow, and partner with BI teams on Tableau dashboards. Python scripting, Git workflows, and CI/CD for data. Data quality and documentation are core to the role.

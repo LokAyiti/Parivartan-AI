@@ -1,0 +1,3 @@
+Data Engineer | Longhorn Fintech | Austin, TX
+
+Design, build, and maintain scalable data pipelines processing millions of events daily. Tech stack: Python, SQL, PySpark, Databricks, Airflow, Kafka. Implement data models in a Delta Lake warehouse, monitor pipeline health, and optimize Spark performance. CI/CD, Git, and automated testing required. 4+ years.

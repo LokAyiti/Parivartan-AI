@@ -1,0 +1,3 @@
+Data Engineer | Cloudspire Analytics | Austin, TX
+
+Join our platform team to design and build ETL pipelines in Python and SQL. You will develop PySpark jobs on Databricks, model data in Delta Lake, and orchestrate workflows with Airflow. We value strong debugging skills, unit testing, and CI/CD automation. 4+ years experience. AWS and Git required; Kafka a plus.

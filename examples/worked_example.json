@@ -1,0 +1,6 @@
+{
+  "_comment": "Calibration few-shot for the rewrite LLM. Replace with YOUR real bullet, real JD line, and hand-written ideal rewrite. The loader refuses placeholder stubs.",
+  "original_bullet": "Developed firmware in C for ARM Cortex-M microcontrollers to collect and buffer sensor data from 12 device nodes, reducing data loss during transmission by 35%.",
+  "target_jd_line": "Build and maintain reliable data pipelines that ingest, transform, and deliver high-volume data with strong data-quality guarantees.",
+  "ideal_rewrite": "Built a reliable ingestion pipeline in C/Python that captured, buffered, and delivered streaming data from 12 distributed device nodes, improving data-quality and cutting transmission data loss by 35%."
+}

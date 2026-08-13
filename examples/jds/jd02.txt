@@ -1,0 +1,3 @@
+Senior Data Engineer | Meridian Health | Austin, TX
+
+Senior data engineer (5+ years) to own data warehousing and data modeling on Snowflake and Databricks. Build scalable batch and streaming pipelines with Spark, Python, and SQL. Orchestrate with Airflow, deploy with Docker and Kubernetes, and drive data quality and data governance standards. Agile team, heavy collaboration with analytics.

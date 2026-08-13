@@ -1,0 +1,32 @@
+Priya Sharma — priya.sharma@example.com — (512) 555-0142 — Austin, TX
+Embedded Systems Engineer
+
+Summary
+Embedded engineer with 6 years of experience building firmware and device software in C and Python. Comfortable owning features end to end, from hardware bring-up to automated testing, and working closely with cross-functional teams in an agile environment.
+
+Skills
+C, Python, SQL, Git, Linux, RTOS, UART/SPI/I2C, pytest, Jenkins CI/CD, JIRA, gdb debugging, unit testing
+
+Experience
+Senior Embedded Engineer | Nexa Devices, Austin, TX | Mar 2021 - Present
+- Developed firmware in C for ARM Cortex-M microcontrollers to collect and buffer sensor data from 12 device nodes, reducing data loss during transmission by 35%.
+- Built Python automation scripts to parse and validate device logs, cutting manual debugging time by 8 hours per week.
+- Designed a SQL-based test results database used by 3 engineering teams to track 4,000+ regression runs per release.
+- Implemented a Jenkins CI/CD pipeline running 250 automated unit tests per commit, raising release confidence and shortening integration cycles from 2 weeks to 3 days.
+- Optimized RTOS task scheduling for concurrent sensor sampling, improving throughput by 22% while keeping latency under 5 ms.
+
+Embedded Engineer | Voltaic Systems, Remote | Jun 2018 - Feb 2021
+- Developed device drivers for UART, SPI, and I2C serial bus protocols, enabling reliable data transfer between 6 sensor peripherals and the main controller.
+- Wrote Python tooling to convert raw binary telemetry into structured CSV datasets for the analytics team, processing 2 GB of logs per day.
+- Created automated calibration workflows that reduced field-device setup time by 40% across 150 deployed units.
+- Collaborated with hardware and QA teams in agile sprints to triage and fix 120+ firmware defects before launch.
+
+Projects
+- Built a Raspberry Pi data logger that streams temperature and humidity readings to a Postgres database and visualizes trends with a Grafana dashboard.
+- Wrote a PySpark script (personal learning project) to clean and aggregate 1M rows of public IoT telemetry data.
+
+Education
+B.S. Electrical Engineering, University of Texas at Austin, 2018
+
+Certifications
+AWS Certified Cloud Practitioner (2023)

@@ -1,0 +1,3 @@
+Data Engineer | Hill Country Retail | Austin, TX
+
+Maintain and optimize ETL pipelines feeding our analytics warehouse. Write Python and SQL daily, schedule workflows in Airflow, and improve data modeling and data governance. Exposure to Databricks, Spark, and Delta Lake preferred. Agile environment; unit testing and debugging skills a must. 3+ years experience.

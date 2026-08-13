@@ -1,0 +1,6 @@
+pypdf>=4.0
+python-docx>=1.1
+# Live JD scraping (optional for offline mode):
+# scrapling[fetchers]>=2.0  — then run: scrapling install
+# LLM rewriting backend (optional for offline mode):
+# openai>=1.40

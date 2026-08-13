@@ -1,0 +1,91 @@
+==================== BASE ====================
+Lokesh Ayiti  
+Location: Houston, TX | Email: ayitilokesh6@gmail.com | Phone: +1 (779) 902 -4211 | LinkedIn  
+Professional Summary  
+  
+Embedded Software and Validation Engineer with 4+ years of experience spanning Battery Management System (BMS) development, 
+embedded software design, ADAS validation, and safety -critical systems testing. Proven track record designing embedded C/C++ 
+solutions, executing HIL/SIL/MIL validation campaigns, and driving cross-functional root-cause analysis using CAN, CAN-FD, UDS, 
+and AUTOSAR -based toolchains. Skilled in blending hands -on development with rigorous verification to deliver ISO 
+26262compliant, production-ready embedded systems  
+Technical Skills  
+  
+Programming:                      Embedded C, C++, Python, MATLAB, CAPL, SQL   
+Protocols:                              CAN, CAN-FD, UDS, J1939, LIN, XCP, SPI, I2C, UART, USB, BLE   
+Microcontrollers:                 STM32, PIC32, ARM Cortex-M   
+Tools:                                     CANoe, CANalyzer, CANape, dSPACE HIL, ETAS INCA, TRACE32 Lauterbach, IPG CarMaker,                    
+STM32CubeIDE   
+RTOS:                                   FreeRTOS, Zephyr, SafeRTOS   
+Standards:                            ISO 26262, ISO 21434, ASPICE, AUTOSAR   
+Traceability:                         IBM DOORS, Jama, Requirements-Based Testing   
+CI/CD & Version Control: Git, Jenkins, GitLab CI, GitHub Actions, Jira   
+Professional Experience  
+ 
+  
+Embedded Software Engineer – BMS | Fluence Energy | Houston, TX | Dec 2025 - Present  
+• Improved fault -detection accuracy by 30% by redesigning over -voltage, over -current, and over -temperature protection logic in 
+Embedded C, validated across pack- and system-level test benches.   
+• Reduced diagnostic ticket resolution time by 40% by leading root -cause analysis on CANFD/UDS communication faults, cutting 
+cross-team escalation cycles from days to hours.   
+• Achieved 100% requirements traceability across 3 concurrent high -voltage battery programs by implementing a structured 
+DOORS/Jama traceability framework linking requirements, test cases, and validation evidence.   
+• Accelerated release validation by 25% by automating regression test suites in Python integrated into Jenkins/GitLab CI pipeli nes.   
+• Improved integration -test readiness by reviewing BMS software changes, validating CAN -FD/UDS interface behavior, and 
+documenting reproducible defects with verification evidence for release decisions.   
+• Strengthened safety-validation coverage by executing fault-injection and boundary-condition tests for voltage, current, temperature, 
+and communication-loss scenarios, confirming safe-state behavior against approved requirements.  
+  
+Embedded Software Engineer - ADAS & BMS Validation | NanoGraf Corporation | Chicago, IL | Jan 2024 - Nov 2025  
+• Validated safety-critical BMS functions across 3 high -voltage platforms (up to 1100V) by executing fault -injection campaigns 
+covering over-voltage, over-current, and communication failure scenarios, ensuring 100% requirement closure.   
+• Cut hardware-in-the-loop debug time by 30% by troubleshooting wiring, communication, and software faults using dSPACE HIL, 
+TRACE32 Lauterbach, and oscilloscope-based diagnostics.   
+• Ensured regulatory compliance across 2 vehicle programs by maintaining full requirements traceability in IBM DOORS and 
+supporting customer audits with structured validation evidence.   
+• Streamlined diagnostic trace analysis by 25% by building Python-based automation scripts for CAN/CAN-FD log parsing and DTC 
+reporting verification.   
+• Delivered a production-ready Adaptive Cruise Control feature 2 sprints ahead of schedule by developing multi-threaded control logic 
+on Zephyr RTOS for concurrent sensor processing.   
+• Reduced software defect leakage by 35% by executing HIL and SIL validation campaigns on dSPACE benches, catching integration 
+issues before vehicle-level testing.   
+• Mitigated 15+ functional safety risks by conducting ISO 26262 HARA and ASIL classification workshops with cross -functional 
+safety teams.   
+• Increased test coverage by 20% by scripting automated CAN/CAN -FD test cases in CANoe and CAPL for BMS -ADAS interface 
+validation.   
+System Analyst | Illinois Department of Public Health | DeKalb, IL | Mar 2023 - Dec 2023  
+• Automated the processing of 120+ disparate data streams by building Python-based ETL scripts, maintaining a 99% data quality rate 
+for state-wide reporting systems.   
+• Increased data capture efficiency by 40% by engineering automated collection pipelines and data validation logic, successfull y 
+processing over 30,000 annual records.   
+• Streamlined stakeholder reporting by developing predictive models and automated visualizations, transforming complex raw system 
+data into actionable operational insights.   
+• Boosted team productivity by 20% by developing and integrating a centralized performance tracking system to measure operation al 
+metrics and system reliability.   
+Embedded Software Engineer | RN Embedded Solutions PVT LTD | Hyderabad, India | Jan 2021 - Dec 2022  
+• Developed embedded communication drivers (UART, SPI, I2C, CAN) for a medical -grade embedded device by writing and unit 
+testing Embedded C modules, achieving zero critical defects at release.   
+• Increased test automation coverage by 40% by building Python and CAPL -based automated regression suites for functional, 
+integration, and safety validation.   
+• Resolved 50+ software defects in safety -critical device firmware by performing fault -injection, negative testing, and root -cause 
+analysis using TRACE32 debugging and log analysis.   
+• Improved release predictability by maintaining bidirectional requirements traceability in IBM DOORS across 4 major firmware 
+releases.   
+Systems Engineer | Astroc as Tech Pvt Ltd | Hyderabad, India | Jun 2020 - Dec 2020  
+• Built and integrated quadcopter and hexacopter UA V platforms, including carbon-fiber frames, motors, ESCs, batteries, embedded 
+flight controllers, GPS, and telemetry hardware.  
+• Integrated and tested LiDAR, thermal -camera, and high -resolution imaging payloads for aerial mapping, terrain surveys, and 
+infrastructure-inspection missions.  
+• Planned and validated 50+ autonomous flight missions using Mission Planner, monitoring battery voltage, GPS, altitude, airspe ed, 
+and telemetry to troubleshoot system issues.  
+• Parsed .tlog and .bin flight logs with automated scripts to analyze flight paths, elevation profiles, and UA V performance aft er field 
+tests.  
+Education  
+ 
+Northern Illinois University, DeKalb, IL, US | Jan 2023 - Dec 2024  
+Master of Science in Operations Management and Information Systems   
+Relevant Coursework: Data Communications and Networking, Database Management Systems, Project Management, Information  
+Security, Cloud Computing   
+ICFAI University, Hyderabad, India | Aug 2018 - May 2022  
+Bachelor of Technology in Electronics & Communication Engineering  
+Relevant Coursework: Programming in C/C++, DBMS, VLSI Design, IoT, Embedded Systems, Digital Electronics, Communication 
+Systems, Signal Processing, Control Systems, Microprocessors  

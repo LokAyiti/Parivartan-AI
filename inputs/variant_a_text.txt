@@ -1,0 +1,146 @@
+Lokesh Ayiti 
+Senior Data Engineer  ·  Agentic AI  |  AWS  |  Azure  |  LangChain  |  LangGraph  |  RAG  |  Python  |  GenAI  ·  6+ Years 
++1 (815) 246-2333 · lokeshayiti@outlook.com . Location - Chicago, IL · Open to Remote & Hybrid . LinkedIn  
+PROFESSIONAL SUMMARY 
+ 
+AI & Data Engineer with experience building production AI-enabled data platforms, multi-step agent workflows, RAG systems, and 
+cloud data pipelines across Azure and AWS. Develops LangChain, LangGraph, and CrewAI  workflows that retrieve and validate 
+enterprise data, generate business-ready insights, and include human review for high-impact actions. Hands-on with Azure OpenAI, 
+Cosmos DB vector search, Databricks Vector Search, FastAPI microservices, Docker, AKS, an d observability tooling. Experienced in 
+Teradata-to-Azure Databricks modernization, document -intelligence services, Medallion data architecture, event -driven ETL, and 
+CI/CD delivery for enterprise data products.  
+TECHNICAL SKILLS 
+ 
+Agentic AI Azure OpenAI, LangChain, LangGraph, CrewAI, Retrieval -Augmented Generation (RAG), 
+prompt engineering, agent orchestration, agent state and memory, tool calling, 
+prompt/model routing, Azure AI Foundry, agent evaluation, prompt regression testing, vector 
+search 
+Languages & APIs Python, PySpark, SQL, T-SQL, Teradata SQL, TypeScript, Node.js, FastAPI, Express.js, Pydantic, 
+REST APIs, gRPC, asynchronous processing, JSON schema validation 
+Azure & Data Platforms Azure Databricks, Delta Lake, ADLS Gen2, Azure Data Factory, Azure Functions, Azure Blob 
+Storage, Azure Cosmos DB for MongoDB, Databricks Vector Search, Azure AI Search, Azure 
+API Management, Microsoft Entra ID, Azure Key Vault, Event Grid, Service Bus, Power BI, ARM 
+Templates, Unity Catalog 
+AWS & Big Data Amazon S3, AWS Glue, AWS Lambda, AWS IAM, AWS CloudFormation, Amazon Athena, 
+Amazon DynamoDB, Amazon RDS, Amazon EC2, Amazon Kinesis, Amazon CloudWatch, 
+Hadoop, HDFS, Hive, Spark, MapReduce, Pig, Sqoop, Oozie, Elasticsearch, Logstash, Kibana 
+LLM Engineering prompt engineering · system prompts · few -shot prompting · chain -of-thought · structured 
+output via function calling · JSON mode · tool use · context window management · LLM 
+evaluation · hallucination mitigation · guardrails · token optimization · streamin g responses · 
+LLM observability (LangSmith · MLflow) 
+DevOps, Testing & 
+Observability 
+Docker, Kubernetes, Azure Kubernetes Service (AKS), Helm, Azure Container Registry, Azure 
+DevOps, GitHub Actions, CI/CD, Git, Terraform, unit testing, integration testing, contract 
+testing, load testing, Application Insights, OpenTelemetry, Prometheus, Gra fana, distributed 
+tracing, SLI/SLO monitoring 
+Data Engineering & 
+Governance 
+Medallion architecture, ETL/ELT, batch and streaming ingestion, schema evolution, SCD Type 
+2, dimensional modeling, data lineage, source -to-target reconciliation, data -quality 
+validation, watermark-based incremental loads, CDC, RBAC, IAM, least-privilege access, secret 
+management 
+PROFESSIONAL EXPERIENCE 
+ 
+AI Engineer | PepsiCo(Contractor) Dec 2025 – Present · Chicago, IL 
+• Designed and productionized a multi-agent AI platform for enterprise data and operational workflows, using LangGraph stateful 
+workflows and conditional routing across data-retrieval, validation, analysis, summarization, and notification agents. 
+• Built multi -step agent workflows using Python, LangChain, LangGraph, and CrewAI to interpret business requests, retrieve 
+contextual data, validate outputs, generate actionable summaries, and route high-impact actions through human review. 
+• Developed stateful agent -memory patterns that retained user requests, application context, retrieved business data, prior 
+agent outputs, and reviewer feedback across multi-step sales, product, supply-chain, and application-support workflows. 
+• Implemented Retrieval-Augmented Generation using Cosmos DB vector capabilities and Databricks Vector Search to ground 
+agent responses in curated business datasets, product documentation, operational runbooks, data -lineage records, and 
+historical support artifacts. 
+• Designed document chunking, embedding, metadata-filtering, and retrieval patterns to improve response relevance and enable 
+agents to provide traceable answers using approved enterprise data sources. 
+• Built FastAPI-based Python microservices with Pydantic schemas and asynchronous processing to expose typed APIs for agent 
+orchestration, retrieval, validation, evaluation, and enterprise application integration. 
+• Created model- and prompt-routing logic to select agent paths and model configurations based on request complexity, context 
+size, latency targets, expected response quality, token consumption, and cost constraints. 
+• Established evaluation and release -gating practices using Azure AI Foundry, scenario datasets, golden test cases, prompt -
+regression suites, and agent simulations to measure response quality and identify retrieval, routing, and tool-use failures before 
+release. 
+• Implemented automated unit , integration, contract, and load testing for prompts, API schemas, retrieval flows, agent -state 
+transitions, tool wrappers, and multi -step workflows; used test results to remediate hallucinations, invalid tool calls, and 
+incomplete responses. 
+• Containerized FastAPI and agent services with Docker, published versioned images to Azure Container Registry, and deployed 
+workloads to Azure Kubernetes Service using Helm charts and Azure DevOps release pipelines. Azure Pipelines supports the 
+build, registry push, and AKS deployment workflow used for containerized applications. 
+• Built secure enterprise integration patterns using gRPC , Redis, Azure Key Vault, and API Management, implementing typed 
+contracts, secrets management, retries, timeouts, idempotency controls, least-privilege access, and audit-ready logging. 
+• Instrumented agent services with Application Insights, OpenTelemetry, Prometheus, and Grafana to monitor distributed traces, 
+retrieval quality, tool-call success, latency, token use, error rates, and overall service health. 
+• Supported the production platform during hypercare  by monitoring SLI/SLO indicators, troubleshooting deployment and 
+workflow issues, conducting root -cause analysis, resolving long -tail agent failures, and incorporating user feedback into later 
+releases. 
+Data Engineer | SourceIQ(Contractor)  Feb 2025 – Nov 2025  ·  Dekalb, IL 
+• Built an AI document-intelligence service in TypeScript/Node.js that ingests RFP PDFs, extracts full text, and uses Azure OpenAI 
+to generate schema-validated intelligence including NAICS codes, geographic requirements, compliance terms, financial terms, 
+and confidence scores. 
+• Developed an Express -based REST API for RFP upload, retrieval, text extraction, and AI analysis; stored documents in Azure 
+Blob Storage and generated time-limited, read-only SAS URLs for controlled document access. 
+• Designed an end-to-end supplier-data platform that ingested unstructured certification and supplier records from procurement 
+portals across all 50 U.S. states and cities, landing raw data in Azure Blob Storage for downstream processing. 
+• Engineered Databricks and PySpark medallion pipelines that transformed nested supplier data into 12 normalized relational 
+tables, using SHA -256 composite keys, merge upserts, and data -quality review queues to prevent duplicates and surface 
+incomplete records. 
+• Generated Azure OpenAI embeddings for supplier profiles and RFP documents, stored vector assets in Delta Lake, and 
+synchronized new or updated records to Azure Cosmos DB for MongoDB through watermark-based CDC and MongoDB Change 
+Streams. 
+• Built event-driven, multi-phase ETL workflows using Python, Azure Functions, and Databricks for content extraction, intelligent 
+chunking, normalization, deduplication, incremental synchronization, and creation of LLM-ready supplier data assets. 
+• Implemented secure API controls using environment-specific API-key authentication, file type and size validation, Helmet/CORS 
+middleware, centralized error handling, and strict TypeScript interfaces for reliable platform integration. 
+• Managed Azure IAM and RBAC access for SourceIQ portal and data resources, applying least -privilege access controls across 
+Cosmos DB, Databricks, Azure Storage, and AI-service integrations. 
+• Containerized concurrent procurement-ingestion and AI-processing services with Docker, published versioned images to Azure 
+Container Registry, and deployed scalable scraper workloads to Kubernetes to support reliable ingestion and processing of 
+supplier data from U.S. state procurement portals.  
+Data Engineer | Infosys (Contractor)  Jun 2023 – Dec 2024  ·  Chicago, IL 
+• Built a five -stage Teradata -to-Azure Databricks migration pipeline using TPT exports, ADLS Gen2, Databricks ingestion, and 
+validation; supported bulk loads for new tables and incremental loads for existing tables across 3,308 objects.  
+• Built automated schema -discovery utilities to identify primary or candidate keys, partition strategies, column metadata, and 
+load dependencies, enabling repeatable migration planning and incremental processing for Teradata objects. 
+• Converted Teradata SQL, stored-procedure logic, and legacy Informatica transformations into PySpark and Spark SQL workloads 
+on Azure Databricks, preserving business rules while modernizing batch processing for Delta Lake. 
+• Refactored legacy Control -M and AutoSys scheduling dependencies into Azure Data Factory orchestration, centralizing 
+execution, parameterization, retry handling, monitoring, and deployment controls in Azure. 
+• Integrated Oracle, Sybase, Teradata, and legacy file-based sources into an ADF-driven ingestion framework, landing source data 
+in ADLS Gen2 before processing through Azure Databricks. 
+• Developed FULL and incremental migration modes using watermark logic, smart -batch partitioning, and metadata -driven 
+configuration to support efficient backfills and recurring loads without reprocessing unchanged data. 
+• Implemented source -to-target lineage analysis for migrated datasets, documenting data origins, transformation logic, 
+dependencies, target schemas, and downstream reporting usage to support impact analysis and auditability. 
+• Built reconciliation controls that compared source and target row counts, key totals, schema structures, and load status; 
+persisted JSON audit records to identify migration gaps and provide traceability for completed loads. 
+• Engineered PySpark pipelines on Delta Lake using Medallion architecture, schema evolution, and SCD Type 2 patterns to create 
+reliable Bronze, Silver, and Gold datasets for semantic models and experimentation workloads. 
+• Designed hybrid batch and event-driven data patterns using Azure Data Factory, Event Grid, and Service Bus to capture product 
+telemetry and application events while automating feedback and downstream processing workflows. 
+• Implemented an ADF concurrency-control pattern that detects competing pipeline executions, prevents duplicate processing, 
+and improves reliability for scheduled and event-triggered ingestion runs. 
+• Routed enterprise data movement through governed ADF pipelines and standardized ingestion patterns, replacing fragmented 
+legacy workflows with centrally monitored Azure-based orchestration. 
+• Built Azure DevOps CI/CD pipelines and ARM -template deployments that create PreProd -to-Prod pull requests and require 
+designated reviewer approval before production deployment.Published curated Gold -layer Databricks datasets to Power BI 
+semantic models with row -level security and scheduled refreshes, supporting governed reporting for bus iness and executive 
+stakeholders. 
+Data Engineer |  Prodapt Solutions        Jan 2020 – Dec 2022  ·  Hyderabad, India 
+• Built AWS Glue ETL pipelines to ingest data from on -premises Oracle and SQL Server databases; transformed CSV, text, XML, 
+and JSON files into Parquet and ORC formats and stored curated data in Amazon S3 data-lake buckets. 
+• Developed Python and boto3-based AWS Lambda functions triggered by S3 upload events to automate Glue crawler creation, 
+metadata catalog updates, and Athena query readiness; configured EventBridge/S3 event triggers for event -driven ingestion 
+workflows. 
+• Engineered AWS data-lake security and deployment controls using IAM roles and S3 bucket policies, CloudFormation templates 
+for promoting Glue crawlers, roles, policies, and jobs across environments, and CloudWatch for application monitoring and 
+debugging. 
+• Developed Hadoop MapReduce, Hive, Pig, Sqoop, and Spark jobs to ingest, cleanse, transform, and analyze multi -source data; 
+migrated complex PL/SQL logic into Spark jobs, loaded outputs to Amazon S3, and supported scheduled Oozie workflows and 
+ad hoc Hive analytics. 
+• Designed data tokenization and de -tokenization solutions using Amazon S3 and AWS Lambda; supported data -catalog and 
+search capabilities with DynamoDB, RDS, Elasticsearch, Logstash, and Kibana for governed data discovery and operational 
+monitoring.  
+EDUCATION 
+ 
+Master's in Management Information Systems (MIS) | Northern Illinois University      Jan 2023 – Dec 2024  . USA 

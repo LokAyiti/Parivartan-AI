@@ -1,0 +1,16 @@
+Data Engineer (Databricks) | Seed JD | Austin, TX
+
+We are looking for a Data Engineer with 4+ years of experience to join our data platform team.
+
+Responsibilities:
+- Design, build, and maintain scalable ETL/ELT data pipelines using Python, SQL, and PySpark on Databricks.
+- Develop data models and data warehousing solutions on Delta Lake to support analytics and reporting.
+- Orchestrate batch and streaming workflows with Airflow; monitor data quality and pipeline health.
+- Collaborate with analytics and product teams in an agile environment to deliver reliable datasets.
+- Optimize Spark jobs for performance and cost; implement CI/CD for data workflows.
+
+Requirements:
+- Strong Python and SQL skills; experience with Spark/PySpark and Databricks.
+- Experience with a cloud platform (AWS, Azure, or GCP) and version control with Git.
+- Familiarity with Kafka or other streaming systems is a plus.
+- Solid debugging, automation, and unit testing practices.

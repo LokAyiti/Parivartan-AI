@@ -1,0 +1,3 @@
+Data Engineer | Guadalupe Robotics | Austin, TX
+
+Ingest and process high-volume telemetry from our robot fleet. Build streaming and batch data pipelines with Kafka, Spark, and Python on AWS; land curated data in Databricks Delta Lake. Orchestrate with Airflow, automate everything, and uphold data quality. SQL, Linux, Git, and strong debugging required. 4+ years.

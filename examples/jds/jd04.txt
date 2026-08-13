@@ -1,0 +1,3 @@
+Data Platform Engineer | Red River Systems | Austin, TX
+
+Build and maintain data integration pipelines across Azure. Develop ETL jobs in Python and SQL, orchestrate with Airflow, and manage infrastructure with Terraform and CI/CD. Experience with Spark, Databricks, and data warehousing preferred. Strong unit testing and debugging practices. 4+ years of experience.

@@ -1,0 +1,3 @@
+ETL Developer | Capitol Analytics | Austin, TX
+
+ETL developer to design data pipelines and data warehousing solutions. Strong SQL and Python; experience with Spark, Airflow orchestration, and data quality frameworks. Automate repetitive workflows, write unit tests, and work in an agile scrum team. Familiarity with Databricks and Delta Lake is a strong plus.

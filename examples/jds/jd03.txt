@@ -1,0 +1,3 @@
+Data Engineer | Bluebonnet Labs | Austin, TX
+
+We need a data engineer to implement and optimize data pipelines for our IoT analytics product. Ingest real-time sensor data with Kafka, transform with PySpark on Databricks, and land curated tables in Delta Lake. Python, SQL, Git, Linux required. Monitoring and automation mindset essential. 3+ years.

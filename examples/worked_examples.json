@@ -1,0 +1,35 @@
+{
+  "_comment": "Calibration few-shot set for the rewrite LLM. Each example shows ONE target family. The ideal rewrites keep every number/fact from the original bullet; only emphasis and terminology shift. Loader refuses placeholder stubs.",
+  "examples": [
+    {
+      "target_family": "data/ai",
+      "original_bullet": "Reduced diagnostic ticket resolution time by 40% by leading root-cause analysis on CAN-FD/UDS communication faults, cutting cross-team escalation cycles from days to hours.",
+      "target_jd_line": "Analyze high-volume operational data, perform root-cause analysis, and build data workflows that accelerate issue resolution.",
+      "ideal_rewrite": "Reduced diagnostic ticket resolution time by 40% by leading root-cause analysis on high-volume CAN-FD/UDS communication-fault data, cutting cross-team escalation cycles from days to hours."
+    },
+    {
+      "target_family": "backend/api",
+      "original_bullet": "Reduced diagnostic ticket resolution time by 40% by leading root-cause analysis on CAN-FD/UDS communication faults, cutting cross-team escalation cycles from days to hours.",
+      "target_jd_line": "Build and maintain Python-based services and workflows that process diagnostic data and support internal teams.",
+      "ideal_rewrite": "Cut cross-team escalation cycles from days to hours by leading root-cause analysis workflows over CAN-FD/UDS diagnostic data with Python-based tooling, reducing ticket resolution time by 40%."
+    },
+    {
+      "target_family": "data/ai",
+      "original_bullet": "Automated the processing of 120+ disparate data streams by building Python-based ETL scripts, maintaining a 99% data quality rate for state-wide reporting systems.",
+      "target_jd_line": "Design, build, and maintain reliable ETL/ELT data pipelines with strong data-quality guarantees.",
+      "ideal_rewrite": "Built Python ETL pipelines processing 120+ disparate data streams for state-wide reporting systems, maintaining a 99% data-quality rate through automated validation logic."
+    },
+    {
+      "target_family": "backend/api",
+      "original_bullet": "Accelerated release validation by 25% by automating regression test suites in Python integrated into Jenkins/GitLab CI pipelines.",
+      "target_jd_line": "Implement automated unit and integration tests in CI/CD pipelines to ensure reliability of backend services.",
+      "ideal_rewrite": "Accelerated release validation by 25% by automating Python regression suites integrated into Jenkins/GitLab CI pipelines, gating releases on automated test results."
+    },
+    {
+      "target_family": "generic",
+      "original_bullet": "Developed firmware in C for ARM Cortex-M microcontrollers to collect and buffer sensor data from 12 device nodes, reducing data loss during transmission by 35%.",
+      "target_jd_line": "Build and maintain reliable data pipelines that ingest, transform, and deliver high-volume data with strong data-quality guarantees.",
+      "ideal_rewrite": "Built a reliable ingestion pipeline in C/Python that captured, buffered, and delivered streaming data from 12 distributed device nodes, improving data quality and cutting transmission data loss by 35%."
+    }
+  ]
+}
